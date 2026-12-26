@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/bonny_mist_5637), committe
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Actually Available](./practice/sql/actually-available) | SQL | Easy | 2026-12-26 |
 | [The Long Way Down](./practice/python/the-long-way-down) | Python | Medium | 2026-12-26 |
 | [Nobody's Byline](./practice/sql/nobody-s-byline) | SQL | Hard | 2026-12-26 |
 

@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/bhavani_gbs), committed he
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [All Green](./practice/sql/all-green) | SQL | Easy | 2026-12-26 |
 | [A Fresh Coat of Paint](./practice/sql/a-fresh-coat-of-paint) | SQL | Easy | 2026-12-26 |
 | [Act Your Age](./practice/sql/act-your-age) | SQL | Easy | 2026-12-26 |
 | [Actually Available](./practice/sql/actually-available) | SQL | Easy | 2026-12-26 |

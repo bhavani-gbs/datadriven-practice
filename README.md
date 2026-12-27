@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/bhavani_gbs), committed he
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Days Out of Place](./practice/python/days-out-of-place) | Python | Medium | 2026-12-27 |
 | [Pods in Distress](./practice/sql/pods-in-distress) | SQL | Easy | 2026-12-27 |
 | [The Long Way Up](./practice/python/the-long-way-up) | Python | Medium | 2026-12-27 |
 | [The Quiet Shelf](./practice/sql/the-quiet-shelf) | SQL | Hard | 2026-12-27 |

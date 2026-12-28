@@ -16,6 +16,7 @@ Scored work from [DataDriven](https://datadriven.io/u/bhavani_gbs), committed he
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [The Crown Jewels](./practice/sql/the-crown-jewels) | SQL | Easy | 2026-12-28 |
 | [The Streak Breaker](./practice/python/the-streak-breaker) | Python | Easy | 2026-12-28 |
 | [Raise Season](./practice/sql/raise-season) | SQL | Medium | 2026-12-28 |
 | [Second in Line](./practice/python/second-in-line) | Python | Easy | 2026-12-28 |

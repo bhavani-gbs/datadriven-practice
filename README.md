@@ -16,6 +16,7 @@ Scored work from [DataDriven](https://datadriven.io/u/bhavani_gbs), committed he
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Second in Line](./practice/python/second-in-line) | Python | Medium | 2026-12-28 |
 | [The Longest Wait](./practice/sql/the-longest-wait) | SQL | Easy | 2026-12-27 |
 | [Days Out of Place](./practice/python/days-out-of-place) | Python | Medium | 2026-12-27 |
 | [Pods in Distress](./practice/sql/pods-in-distress) | SQL | Easy | 2026-12-27 |

@@ -16,6 +16,7 @@ Scored work from [DataDriven](https://datadriven.io/u/bhavani_gbs), committed he
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [What Monday Remembers](./practice/sql/what-monday-remembers) | SQL | Medium | 2026-12-29 |
 | [The First Encounter](./practice/python/the-first-encounter) | Python | Easy | 2026-12-28 |
 | [While Supplies Last](./practice/sql/while-supplies-last) | SQL | Medium | 2026-12-28 |
 | [The Crown Jewels](./practice/sql/the-crown-jewels) | SQL | Easy | 2026-12-28 |

@@ -16,6 +16,7 @@ Scored work from [DataDriven](https://datadriven.io/u/bhavani_gbs), committed he
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [One Rung Down](./practice/sql/one-rung-down) | SQL | Medium | 2026-12-31 |
 | [Night After Night](./practice/sql/night-after-night) | SQL | Medium | 2026-12-30 |
 | [What the Ledger Remembers](./practice/python/what-the-ledger-remembers) | Python | Easy | 2026-12-30 |
 | [The Most We Share](./practice/python/the-most-we-share) | Python | Medium | 2026-12-29 |

@@ -16,6 +16,7 @@ Scored work from [DataDriven](https://datadriven.io/u/bhavani_gbs), committed he
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Letters in the Noise](./practice/python/letters-in-the-noise) | Python | Hard | 2027-01-01 |
 | [Break Through](./practice/sql/break-through) | SQL | Hard | 2027-01-01 |
 | [Blast Radius](./practice/sql/blast-radius) | SQL | Hard | 2027-01-01 |
 | [North of the Line](./practice/sql/north-of-the-line) | SQL | Medium | 2027-01-01 |

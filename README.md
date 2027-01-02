@@ -16,6 +16,7 @@ Scored work from [DataDriven](https://datadriven.io/u/bhavani_gbs), committed he
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Below the Boardroom](./practice/sql/below-the-boardroom) | SQL | Easy | 2027-01-02 |
 | [Parallel Traces](./practice/sql/parallel-traces) | SQL | Hard | 2027-01-02 |
 | [Letters in the Noise](./practice/python/letters-in-the-noise) | Python | Hard | 2027-01-01 |
 | [Break Through](./practice/sql/break-through) | SQL | Hard | 2027-01-01 |
